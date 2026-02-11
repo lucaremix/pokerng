@@ -2,8 +2,6 @@
 
 A modern, minimal Pokémon random team generator with advanced filtering options.
 
-![PokéRNG Preview](preview.png)
-
 ## 🎮 Features
 
 - **Advanced Filtering System**
@@ -27,21 +25,7 @@ A modern, minimal Pokémon random team generator with advanced filtering options
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://your-username.github.io/pokerng/)
-
-## 📦 Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/lucaremix/pokerng.git
-cd pokerng
-```
-
-2. Add your background image (optional):
-   - Place `gliscor_background.png` in the root directory
-   - Or modify the `background-image` URL in the CSS
-
-3. Open `index.html` in your browser or deploy to GitHub Pages
+[View Live Demo](https://lucaremix.github.io/pokerng/)
 
 ## 🎯 How to Use
 
@@ -66,36 +50,12 @@ cd pokerng
 - **Font**: Inter (Google Fonts)
 - **Browser Support**: All modern browsers (Chrome, Firefox, Safari, Edge)
 
-## 📝 Customization
-
-### Change Background
-Edit line 37-42 in `index.html`:
-```css
-background-image: 
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.80), rgba(0, 0, 0, 0.80)),
-    url('your-background.png');
-```
-
-### Adjust Colors
-Modify CSS variables in `:root` (lines 18-30):
-```css
-:root {
-    --bg-primary: #000000;
-    --text-primary: #ffffff;
-    /* ... */
-}
-```
-
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to:
 - Report bugs
 - Suggest new features
 - Submit pull requests
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
